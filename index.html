@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>María de los Ríos · UX/UI Designer · IXA Studio</title>
+  <meta name="description" content="Portafolio de María de los Ríos, diseñadora UX/UI y fundadora de IXA Studio. Landing pages, webs, apps, prototipos en Figma y auditorías UX en Lima, Perú.">
+  <meta property="og:title" content="María de los Ríos · UX/UI Designer">
+  <meta property="og:description" content="Diseñadora UX/UI y fundadora de IXA Studio.">
+  <meta property="og:image" content="assets/foto-maria.jpg">
+  <meta name="theme-color" content="#020B4F">
+  <link rel="icon" href="assets/logo-ixa.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Aplica el tema guardado antes de pintar (evita parpadeo)
+    (function () {
+      try {
+        var t = localStorage.getItem('ixa-tema');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Sprite de íconos -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></symbol>
+      <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></symbol>
+      <symbol id="i-grad" viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+      <symbol id="i-brief" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+      <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.5 13L17 22l-5-3-5 3 1.5-9"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.7A8.4 8.4 0 1 1 21 11.5z"/></symbol>
+      <symbol id="i-idea" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></symbol>
+      <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/><path d="M16 4a4 4 0 0 1 0 8M22 21c0-3-1.8-5.6-4.5-6.6"/></symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/><path d="M6.5 17A2.5 2.5 0 0 0 4 19.5 2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+      <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></symbol>
+      <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></symbol>
+      <symbol id="i-discord" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="6"/><path d="M6 12h4M8 10v4"/><circle cx="16" cy="11" r="1"/><circle cx="18" cy="13" r="1"/></symbol>
+      <symbol id="i-behance" viewBox="0 0 24 24"><path d="M3 6h5.5a3 3 0 0 1 0 6H3zM3 12h6a3 3 0 0 1 0 6H3z"/><path d="M14 13h7a3.5 3.5 0 0 0-7 0 3.5 3.5 0 0 0 6.3 2.1M15 7h5"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#sobre-mi">Saltar al contenido</a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container">
+      <div class="brand">
+        <a href="#sobre-mi" class="logo" aria-label="IXA Studio, ir al inicio">
+          <img src="assets/logo-ixa.png" alt="IXA Studio" width="102" height="72">
+        </a>
+        <div class="brand__name">
+          <div class="theme" role="group" aria-label="Tema de color">
+            <button class="theme__opt" data-set-theme="dark" aria-pressed="true"><svg class="ic"><use href="#i-moon"/></svg>Oscuro</button>
+            <button class="theme__opt" data-set-theme="light" aria-pressed="false"><svg class="ic"><use href="#i-sun"/></svg>Claro</button>
+          </div>
+          <p class="name">María de los Ríos</p>
+          <p class="role">UX/UI Designer · Fundadora de IXA Studio</p>
+        </div>
+      </div>
+      <nav class="tabs" aria-label="Secciones">
+        <a class="tab is-active" href="#sobre-mi"><svg class="ic"><use href="#i-user"/></svg><span>Sobre mí</span></a>
+        <a class="tab" href="#habilidades"><svg class="ic"><use href="#i-pen"/></svg><span>Habilidades técnicas</span></a>
+        <a class="tab" href="#estudios"><svg class="ic"><use href="#i-grad"/></svg><span>Estudios</span></a>
+        <a class="tab" href="#trabajos"><svg class="ic"><use href="#i-brief"/></svg><span>Trabajos realizados</span></a>
+        <a class="tab" href="#blandas"><svg class="ic"><use href="#i-heart"/></svg><span>Habilidades blandas</span></a>
+        <a class="tab" href="#certificados"><svg class="ic"><use href="#i-award"/></svg><span>Certificados</span></a>
+        <a class="tab" href="#contacto"><svg class="ic"><use href="#i-mail"/></svg><span>Encuéntrame</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== 01 SOBRE MÍ ===== -->
+    <section id="sobre-mi" class="hero">
+      <span class="glow glow--purple" aria-hidden="true"></span>
+      <span class="glow glow--pink" aria-hidden="true"></span>
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow anim" style="--d:.45s"><b>01</b><i></i>SOBRE MÍ</p>
+          <div class="anim" style="--d:.6s">
+            <h1 class="h1">Soy diseñadora<br><span class="grad-warm">UX/UI</span></h1>
+            <p class="lead with-poly"><span class="poly" aria-hidden="true"></span>Empatizo con las personas y entiendo lo que necesitan como punto de partida para idear y diseñar experiencias digitales claras, útiles y memorables.</p>
+          </div>
+          <div class="anim" style="--d:.75s">
+            <h2 class="h1b">Fundadora de <span class="grad-cool">IXA Studio</span></h2>
+            <p class="text">Dirijo un estudio independiente de diseño de productos digitales: landing pages, webs, apps, wireframes y prototipos en Figma, investigación y auditorías UX.</p>
+          </div>
+          <div class="actions anim" style="--d:.9s">
+            <a href="#trabajos" class="btn btn--primary">Ver trabajos <svg class="ic"><use href="#i-arrow"/></svg></a>
+            <a href="assets/CV-Maria-de-los-Rios.pdf" class="btn btn--ghost" download>Descargar CV <svg class="ic"><use href="#i-download"/></svg></a>
+          </div>
+        </div>
+
+        <div class="art" aria-hidden="false">
+          <span class="art__ring"></span>
+          <span class="art__blob"></span>
+          <img class="art__photo" src="assets/foto-maria.jpg" alt="María de los Ríos en su estudio de IXA Studio" width="460" height="368">
+          <span class="shape s1 hex spin"></span>
+          <span class="shape s2 tri spin-rev"></span>
+          <span class="shape s3 star pulse"></span>
+          <span class="shape s4 hex pulse"></span>
+          <span class="shape s5 tri spin"></span>
+          <span class="shape s6 diamond pulse"></span>
+          <span class="shape s7 hex spin-rev"></span>
+          <span class="shape s8 tri pulse"></span>
+          <span class="badge badge--a"><i class="dot dot--orange"></i>1er puesto · Makeathon 2026</span>
+          <span class="badge badge--b"><i class="dot dot--cyan"></i>Lima, Perú · Disponible para proyectos</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 02 HABILIDADES TÉCNICAS ===== -->
+    <section id="habilidades" class="section section--alt">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow"><b>02</b><i></i>HABILIDADES TÉCNICAS</p>
+          <h2 class="h2">Herramientas con las que <span class="grad-warm">diseño y construyo</span></h2>
+          <p class="text">Del descubrimiento al prototipo y del prototipo al código: un flujo pensado para entregar diseños listos para desarrollo.</p>
+        </header>
+        <div class="grid-2">
+          <article class="card skill reveal">
+            <div class="skill__head">
+              <span class="icon-box icon-box--pink"><svg class="ic"><use href="#i-pen"/></svg></span>
+              <div><h3 class="h3">Diseño UX/UI</h3><p class="muted">Investigación, estrategia e interfaz</p></div>
+            </div>
+            <ul class="chips chips--pink">
+              <li>Figma</li><li>FigJam</li><li>Figma Design Agent (IA)</li><li>Wireframes</li><li>Prototipado interactivo</li><li>Design Systems</li><li>Motion UI y microinteracciones</li><li>Investigación UX</li><li>Auditorías UX</li><li>Adobe Photoshop</li><li>Adobe Illustrator</li><li>Branding</li>
+            </ul>
+          </article>
+          <article class="card skill reveal">
+            <div class="skill__head">
+              <span class="icon-box icon-box--cyan"><svg class="ic"><use href="#i-web"/></svg></span>
+              <div><h3 class="h3">Desarrollo web</h3><p class="muted">Del diseño a una web funcional</p></div>
+            </div>
+            <ul class="chips chips--cyan">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Visual Studio Code</li><li>Diseño responsive</li><li>Handoff a desarrollo</li><li>Behance</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 03 ESTUDIOS ===== -->
+    <section id="estudios" class="section">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow"><b>03</b><i></i>ESTUDIOS Y EXPERIENCIA</p>
+          <h2 class="h2">Formación y <span class="grad-warm">camino profesional</span></h2>
+        </header>
+        <div class="timeline-line reveal"></div>
+        <div class="grid-3">
+                    <article class="card hito reveal">
+            <span class="period">2024</span>
+            <h3 class="h3">UX &amp; UI Designer</h3>
+            <p class="place">Toulouse Lautrec · Educación Continua</p>
+            <p class="muted">Diseño de Interacción (IxD) y Diseño de Interfaces (UID): del flujo de usuario al diseño visual de la interfaz.</p>
+          </article>
+          <article class="card hito reveal">
+            <span class="period">2023 — 2026</span>
+            <h3 class="h3">Experiencia profesional</h3>
+            <p class="place">Resource.co</p>
+            <p class="muted">Práctica profesional en un entorno digital, que combino con mi formación en diseño de producto.</p>
+          </article>
+          <article class="card hito reveal">
+            <span class="period">Actualidad</span>
+            <h3 class="h3">Fundadora y diseñadora</h3>
+            <p class="place">IXA Studio · IXA Studio Academy</p>
+            <p class="muted">Diseño productos digitales para clientes y comparto lo que aprendo a través de la academia.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 04 TRABAJOS ===== -->
+    <section id="trabajos" class="section section--alt">
+      <div class="container">
+        <div class="work-head">
+          <header class="sec-head reveal">
+            <p class="eyebrow"><b>04</b><i></i>TRABAJOS REALIZADOS</p>
+            <h2 class="h2">Proyectos <span class="grad-warm">seleccionados</span></h2>
+            <p class="text">Dos productos digitales de IXA Studio, diseñados de principio a fin: desde la investigación hasta el prototipo final.</p>
+          </header>
+          <div class="filters reveal" role="group" aria-label="Filtrar proyectos">
+            <button class="filter is-active" data-filter="todos">Todos</button>
+            <button class="filter" data-filter="educacion">Educación</button>
+            <button class="filter" data-filter="ecommerce">E-commerce</button>
+          </div>
+        </div>
+        <div class="grid-2 projects">
+          <a class="project reveal" data-cat="educacion" href="https://www.behance.net/mariaidelos1" target="_blank" rel="noopener">
+            <div class="project__cover">
+              <img src="assets/ixa-academy.jpg" alt="Pantalla de la web de IXA Studio Academy" loading="lazy">
+              <span class="tag tag--pink">UX/UI</span>
+            </div>
+            <div class="project__body">
+              <p class="kicker">PLATAFORMA EDUCATIVA</p>
+              <h3 class="h3 h3--lg">IXA Studio Academy</h3>
+              <p class="muted">Academia de diseño digital con rutas Junior, Intermediate y Master, clases en vivo por Google Meet, IXA Quiz y comunidad en Discord.</p>
+              <span class="link">Ver caso de estudio <svg class="ic"><use href="#i-arrow"/></svg></span>
+            </div>
+          </a>
+          <a class="project reveal" data-cat="ecommerce" href="https://www.behance.net/mariaidelos1" target="_blank" rel="noopener">
+            <div class="project__cover project__cover--store">
+              <span class="project__mark">IXA Store</span>
+              <span class="tag tag--cyan">E-commerce</span>
+            </div>
+            <div class="project__body">
+              <p class="kicker">TIENDA EN LÍNEA</p>
+              <h3 class="h3 h3--lg">IXA Store</h3>
+              <p class="muted">Tienda en línea de IXA Studio: catálogo de productos, experiencia de compra clara y un checkout simple y confiable.</p>
+              <span class="link">Ver caso de estudio <svg class="ic"><use href="#i-arrow"/></svg></span>
+            </div>
+          </a>
+        </div>
+        <div class="center reveal">
+          <a class="btn btn--ghost" href="https://www.behance.net/mariaidelos1" target="_blank" rel="noopener">Ver todos los proyectos en Behance <svg class="ic"><use href="#i-behance"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 05 HABILIDADES BLANDAS ===== -->
+    <section id="blandas" class="section">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow"><b>05</b><i></i>HABILIDADES BLANDAS</p>
+          <h2 class="h2">Cómo trabajo <span class="grad-warm">con las personas</span></h2>
+        </header>
+        <div class="grid-3">
+          <article class="card soft reveal"><span class="icon-box"><svg class="ic"><use href="#i-heart"/></svg></span><h3 class="h3">Empatía</h3><p class="muted">Escucho antes de diseñar: entiendo el contexto, los objetivos y las frustraciones de cada usuario.</p></article>
+          <article class="card soft reveal"><span class="icon-box"><svg class="ic"><use href="#i-chat"/></svg></span><h3 class="h3">Comunicación clara</h3><p class="muted">Explico decisiones de diseño con argumentos simples, tanto a clientes como a desarrolladores.</p></article>
+          <article class="card soft reveal"><span class="icon-box"><svg class="ic"><use href="#i-idea"/></svg></span><h3 class="h3">Pensamiento crítico</h3><p class="muted">Cuestiono supuestos, audito experiencias y priorizo lo que realmente aporta valor.</p></article>
+          <article class="card soft reveal"><span class="icon-box"><svg class="ic"><use href="#i-team"/></svg></span><h3 class="h3">Trabajo colaborativo</h3><p class="muted">Diseño en equipo, recibo feedback con apertura y coordino entregables con cada área.</p></article>
+          <article class="card soft reveal"><span class="icon-box"><svg class="ic"><use href="#i-refresh"/></svg></span><h3 class="h3">Adaptabilidad</h3><p class="muted">Me ajusto a nuevos briefs, herramientas y plazos sin perder la calidad del resultado.</p></article>
+          <article class="card soft reveal"><span class="icon-box"><svg class="ic"><use href="#i-book"/></svg></span><h3 class="h3">Aprendizaje continuo</h3><p class="muted">Me actualizo en IA aplicada al diseño, motion UI y desarrollo web, y lo comparto en IXA Academy.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 06 CERTIFICADOS ===== -->
+    <section id="certificados" class="section section--alt">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow"><b>06</b><i></i>CERTIFICADOS Y LOGROS</p>
+          <h2 class="h2"><span class="grad-warm">Reconocimientos</span> y formación complementaria</h2>
+        </header>
+        <div class="grid-2 grid-2--tight">
+          <article class="card logro reveal" style="grid-column: 1 / -1;"><span class="icon-box icon-box--warm"><svg class="ic"><use href="#i-award"/></svg></span><div><span class="year">Oct. 2026</span><h3 class="h3">Primer puesto · Makeathon 2026</h3><p class="muted">Friends of Figma Lima · con Pedro Hernandez (Figma)</p></div></article>
+          <article class="card logro reveal"><span class="icon-box icon-box--warm"><svg class="ic"><use href="#i-award"/></svg></span><div><span class="year">Oct. 2026 · 2 h</span><h3 class="h3">Design Systems e IA: nuevas formas de trabajar con Figma</h3><p class="muted">Friends of Figma Lima · UTEC · VASS · con Raúl Marín</p></div></article>
+          <article class="card logro reveal"><span class="icon-box icon-box--warm"><svg class="ic"><use href="#i-award"/></svg></span><div><span class="year">Oct. 2026 · 12 h</span><h3 class="h3">ConfOps26 · Conferencia de DesignOps</h3><p class="muted">DesignOps Latam · Lima, presencial</p></div></article>
+          <article class="card logro reveal"><span class="icon-box icon-box--warm"><svg class="ic"><use href="#i-award"/></svg></span><div><span class="year">Oct. 2026 · 3 h</span><h3 class="h3">The Product Room · Workshop de diseño de producto</h3><p class="muted">Repensar · con Leomar Hernández</p></div></article>
+          <article class="card logro reveal"><span class="icon-box icon-box--warm"><svg class="ic"><use href="#i-award"/></svg></span><div><span class="year">Oct. 2026 · 4 h</span><h3 class="h3">Iniciación al Desarrollo con IA · El Nuevo Programador</h3><p class="muted">MoureDev · BIG school</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 07 CONTACTO ===== -->
+    <section id="contacto" class="section">
+      <div class="container">
+        <div class="panel reveal">
+          <div class="panel__text">
+            <p class="eyebrow"><b>07</b><i></i>ENCUÉNTRAME</p>
+            <h2 class="h2">¿Diseñamos tu próxima <span class="grad-warm">experiencia digital</span>?</h2>
+            <p class="text">Cuéntame tu idea y te respondo con una propuesta a tu medida. Diseño landing pages, webs, apps y auditorías UX.</p>
+            <a class="btn btn--primary" href="mailto:studiodeixa@gmail.com">Escríbeme <svg class="ic"><use href="#i-chat"/></svg></a>
+            <img class="panel__photo" src="assets/maria-escenario.jpg" alt="María de los Ríos presentando un proyecto" loading="lazy">
+          </div>
+          <ul class="contact">
+            <li><button class="row" data-copy="studiodeixa@gmail.com"><span class="icon-box icon-box--sm"><svg class="ic"><use href="#i-mail"/></svg></span><span class="row__txt"><small>CORREO · clic para copiar</small><b>studiodeixa@gmail.com</b></span><svg class="ic row__arrow"><use href="#i-arrow"/></svg></button></li>
+            <li><a class="row" href="https://www.behance.net/mariaidelos1" target="_blank" rel="noopener"><span class="icon-box icon-box--sm"><svg class="ic"><use href="#i-behance"/></svg></span><span class="row__txt"><small>BEHANCE</small><b>behance.net/mariaidelos1</b></span><svg class="ic row__arrow"><use href="#i-arrow"/></svg></a></li>
+            <li><a class="row" href="https://wa.me/51997648192" target="_blank" rel="noopener"><span class="icon-box icon-box--sm"><svg class="ic"><use href="#i-chat"/></svg></span><span class="row__txt"><small>WHATSAPP BUSINESS</small><b>Escríbeme por WhatsApp</b></span><svg class="ic row__arrow"><use href="#i-arrow"/></svg></a></li>
+            <li><a class="row" href="https://www.instagram.com/studiodeixa?hvrq=eHk2OHpzMHBxdWdk&utm_source=qr" target="_blank" rel="noopener"><span class="icon-box icon-box--sm"><svg class="ic"><use href="#i-insta"/></svg></span><span class="row__txt"><small>INSTAGRAM</small><b>IXA Studio</b></span><svg class="ic row__arrow"><use href="#i-arrow"/></svg></a></li>
+            <li><a class="row" href="https://discord.gg/aUxNvHT6gd" target="_blank" rel="noopener"><span class="icon-box icon-box--sm"><svg class="ic"><use href="#i-discord"/></svg></span><span class="row__txt"><small>DISCORD</small><b>Comunidad IXA Studio Academy</b></span><svg class="ic row__arrow"><use href="#i-arrow"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__in">
+      <div class="footer__brand">
+        <a href="#sobre-mi" class="logo logo--sm" aria-label="Volver arriba"><img src="assets/logo-ixa.png" alt="IXA Studio" width="72" height="51"></a>
+        <p class="muted">© <span id="year">2026</span> IXA Studio · María de los Ríos. Todos los derechos reservados.</p>
+      </div>
+      <p class="muted">Diseñado en Figma · Lima, Perú</p>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="main.js"></script>
+</body>
+</html>
